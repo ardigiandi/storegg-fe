@@ -16,6 +16,7 @@ import {
   MenuIcon,
   RotateCcwKeyIcon,
 } from "lucide-react";
+import ProfileMenu from "@/components/fragments/ProfileMenu";
 
 const MobileNavbar = () => {
   const [showMobileMenu, setShowMobileMenu] = useState(false);
@@ -45,7 +46,7 @@ const MobileNavbar = () => {
             <SheetTitle>Menu</SheetTitle>
           </SheetHeader>
 
-          <nav className="flex flex-col gap-3 mx-3 justify-between h-lvh">
+          <nav className="flex flex-col gap-3 mx-3 py-4 justify-between h-lvh">
             <div className="flex flex-col gap-4">
               {navbarItems.map((item, index) => (
                 <Button
@@ -58,7 +59,8 @@ const MobileNavbar = () => {
                 </Button>
               ))}
             </div>
-            <Button>Sign In</Button>
+            {/* <Button>Sign In</Button> */}
+            <ProfileMenu align="start" />
           </nav>
         </SheetContent>
       </Sheet>
